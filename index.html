@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+<head>
+<meta charset="utf-8">
+<title>Nongnuch Ketui profile</title>
+<meta name="claude:search" content="Bilingual Thai and English profile website of Asst. Prof. Nongnuch Ketui, Ph.D., computer scientist and AI educator. Readers switch language, browse roles, awards, funded projects and a photo gallery, and search or filter publications. Lac red and marigold look with a stepped Nan weaving pattern. Also: academic homepage, CV site, portfolio.">
+<meta name="description" content="ผู้ช่วยศาสตราจารย์ ดร.นงนุช เกตุ้ย – Asst. Prof. Nongnuch Ketui, Ph.D. Artificial intelligence, natural language processing and AI workforce development.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0f17);--ink:light-dark(#241320,#f7eaf0);--mute:light-dark(#6a5563,#c4aab8);--line:light-dark(#e6d8df,#4a3041);--lac:light-dark(#8a1538,#6d102c);--link:light-dark(#8a1538,#ff9db4);--gold:#f6b73c;--bar:light-dark(#8a1538,#ff7d9b);--tint:light-dark(#fbeef1,#2a1722);--indigo:light-dark(#27235c,#221e4d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Anuphan,"Noto Sans Thai","Leelawadee UI",Thonburi,sans-serif;overflow-x:clip}
+[data-lang=th] .en,[data-lang=en] .th{display:none}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}ul{padding:0;list-style:none}
+h1{font-size:clamp(34px,4.8vw,52px);line-height:1.25;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.3;font-weight:700;text-wrap:balance;margin-bottom:.7em}
+h3{font-size:20px;line-height:1.45;font-weight:600}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+button,input{font:inherit;font-size:16px}button{cursor:pointer}
+.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.tint{background:var(--tint)}.mute{color:var(--mute)}small,.sm{font-size:15px;line-height:1.6}
+
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:20px;height:64px}
+header b{white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px;color:var(--ink);text-decoration:none;font-size:15px}nav a:hover{text-decoration:underline}
+.lang{flex:none;display:flex;border:1px solid var(--ink);border-radius:6px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--ink);height:44px;min-width:48px;font-weight:600}
+.lang [aria-pressed=true]{background:var(--lac);color:#fff}
+
+.hero{background:var(--lac);color:#fff;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);overflow:hidden}
+.say{padding:clamp(40px,5vw,76px) clamp(20px,4vw,64px) clamp(40px,5vw,76px) max(5vw,16px,calc((100vw - 1240px)/2));align-self:center}
+.alt{font-size:clamp(18px,1.9vw,23px);line-height:1.5;margin:10px 0 24px;color:#ffdbe4}
+.say .lead{font-size:18px;max-width:34em;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta a,.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;background:none;color:inherit}
+.cta a:first-child{background:var(--gold);border-color:var(--gold);color:#241320}
+.pic{position:relative;display:grid;place-items:end center;padding-top:40px;min-height:560px}
+.pic svg{position:absolute;inset:0;width:100%;height:100%}
+.pic img{position:relative;width:min(74%,430px);aspect-ratio:3/4;object-fit:cover;object-position:50% 0;box-shadow:0 0 0 10px var(--lac)}
+.weave{display:block;width:100%;height:60px}
+
+.fig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2.3fr) minmax(0,1fr);gap:28px}
+.fig b{display:block;font-size:clamp(28px,2.9vw,38px);line-height:1.2;color:var(--link)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,80px)}
+.two p+p{margin-top:1em}
+.rows li{padding:14px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 18px}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.rows time,.yr{color:var(--link);font-weight:600;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.tags li{background:var(--bg);padding:5px 14px;border-radius:6px;font-size:15px}
+
+blockquote{margin:0;font-size:clamp(21px,2.5vw,31px);line-height:1.6;font-weight:500;max-width:36em}
+.ind{background:var(--indigo);color:#fff}.ind .sm{color:#d5d2f2;margin-top:18px}
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px)}
+.work p{margin-top:8px}
+
+
+.lacb{background:var(--lac);color:#fff}
+.top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;margin-bottom:44px}
+.top b{display:block;font-size:clamp(23px,2.6vw,32px);line-height:1.4;margin-bottom:10px}
+.lacb .rows{columns:2;column-gap:56px}.lacb .rows li{break-inside:avoid;grid-template-columns:5.6em minmax(0,1fr);border-color:#ffffff3d}.lacb .rows li:last-child{border-bottom:0}.lacb time{color:var(--gold)}
+
+.proj li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 18px;padding:18px 0;border-top:1px solid var(--line)}.proj .yr{line-height:1.75}
+.proj i{display:inline-block;width:12px;height:12px;margin-right:8px;background:var(--gold)}.proj .l{background:var(--bar)}
+details{margin-top:24px}summary{cursor:pointer;font-weight:600;padding:10px 0;color:var(--link)}
+
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.ctl input{flex:1 1 240px;height:46px;padding:0 14px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink)}
+.ctl button{height:46px;padding:0 16px;border:1px solid var(--mute);border-radius:6px;background:var(--bg);color:var(--ink)}.ctl [aria-pressed=true]{background:var(--lac);border-color:var(--lac);color:#fff}
+.pubs li{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:16px;padding:15px 0;border-top:1px solid var(--line)}
+.pubs p{font-weight:600;line-height:1.55}.pubs small{display:block;color:var(--mute);overflow-wrap:anywhere}
+
+.gal{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px}
+.gal figure{flex:0 0 min(560px,86vw);scroll-snap-align:start}.gal img{width:100%;aspect-ratio:3/2;object-fit:cover;background:#0003}.gal .whole{object-fit:contain;background:#0a2f7a}
+figcaption{padding-top:10px;font-size:15px;line-height:1.6}
+.gh{display:flex;justify-content:space-between;align-items:start;gap:16px}.gh div{display:flex;gap:8px;flex:none}.gh button{width:48px;height:48px;border-radius:6px;border:1px solid var(--ink);background:none;color:inherit;font-size:22px}
+.talk{columns:2;column-gap:56px}.talk li{break-inside:avoid;padding:11px 0;border-top:1px solid var(--line)}
+footer{background:var(--lac);color:#fff}footer a{color:#fff}footer .two{align-items:start}
+.mail{font-size:clamp(20px,2.7vw,32px);font-weight:700;overflow-wrap:anywhere;display:block;margin-bottom:18px}
+address{font-style:normal}address+address{margin-top:22px}
+@media(max-width:980px){header .in{flex-wrap:wrap;height:auto;gap:0 12px;padding-top:8px}header b{margin-right:auto}nav{order:3;width:100%;margin:0 -10px}html{scroll-padding-top:116px}}
+@media(max-width:760px){.two,.top,.work{grid-template-columns:minmax(0,1fr)}.fig{grid-template-columns:repeat(2,minmax(0,1fr))}.fig .wide,.fig .wide+p{grid-column:1/-1}.lacb .rows,.talk{columns:1}}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.pic{min-height:0;order:-1;padding-top:28px}.pic img{width:66%;aspect-ratio:1/1.12}.say{padding-top:28px}.rows li{grid-template-columns:minmax(0,1fr)}.lacb .rows li{grid-template-columns:4.6em minmax(0,1fr)}.proj li{grid-template-columns:minmax(0,1fr)}.pubs li{grid-template-columns:minmax(0,1fr);gap:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<b><span class="th">ผศ.ดร.นงนุช เกตุ้ย</span><span class="en">Nongnuch Ketui</span></b>
+<nav aria-label="Sections">
+<a href="#about"><span class="th">ประวัติ</span><span class="en">About</span></a><a href="#work"><span class="th">งานเพื่อสังคม</span><span class="en">Impact</span></a><a href="#awards"><span class="th">รางวัล</span><span class="en">Awards</span></a><a href="#projects"><span class="th">โครงการวิจัย</span><span class="en">Projects</span></a><a href="#publications"><span class="th">ผลงานตีพิมพ์</span><span class="en">Publications</span></a><a href="#gallery"><span class="th">ภาพกิจกรรม</span><span class="en">Gallery</span></a><a href="#contact"><span class="th">ติดต่อ</span><span class="en">Contact</span></a>
+</nav>
+<div class="lang" role="group" aria-label="ภาษา / Language"><button id="b-th" lang="th" aria-label="ภาษาไทย">ไทย</button><button id="b-en" lang="en" aria-label="English">EN</button></div>
+</div></header>
+<main>
+<section class="hero">
+<div class="say">
+<h1><span class="th">ผู้ช่วยศาสตราจารย์ ดร.นงนุช&nbsp;เกตุ้ย</span><span class="en">Asst. Prof. Nongnuch&nbsp;Ketui, Ph.D.</span></h1>
+<p class="alt"><span class="th" lang="en">Asst. Prof. Nongnuch Ketui, Ph.D.</span><span class="en" lang="th">ผู้ช่วยศาสตราจารย์ ดร.นงนุช เกตุ้ย</span></p>
+<p class="lead"><span class="th">นักวิจัยปัญญาประดิษฐ์และการประมวลผลภาษาธรรมชาติ, อาจารย์สาขาวิชาวิทยาการคอมพิวเตอร์ มทร.ล้านนา น่าน, อุปนายกคนที่ 1 สมาคมปัญญาประดิษฐ์ประเทศไทย, และหัวหน้าโครงการพัฒนากำลังคนด้าน AI ของประเทศ</span><span class="en">Researcher in artificial intelligence and natural language processing, lecturer in computer science at RMUTL Nan, First Vice President of the Artificial Intelligence Association of Thailand, and leader of national AI workforce projects.</span></p>
+<div class="cta"><a href="#publications"><span class="th">ดูผลงานวิจัย</span><span class="en">See the research</span></a><a href="#contact"><span class="th">ติดต่อ</span><span class="en">Get in touch</span></a></div>
+</div>
+<div class="pic"><svg aria-hidden="true"><defs><pattern id="nam" width="160" height="150" patternUnits="userSpaceOnUse"></pattern></defs><rect width="100%" height="100%" fill="url(#nam)"/></svg><img src="img/portrait.jpg" alt="ผู้ช่วยศาสตราจารย์ ดร.นงนุช เกตุ้ย / Asst. Prof. Nongnuch Ketui" width="525" height="788"></div>
+</section>
+
+<section class="band"><div class="in fig">
+<p><b id="led"></b><span class="th">โครงการวิจัยและพัฒนาที่เป็นหัวหน้าโครงการ ปี 2564–2570</span><span class="en">research and development projects as leader, 2021–2027</span></p>
+<p><b id="n"></b><span class="th">ผลงานวิชาการที่รวบรวมไว้ในหน้านี้ ตั้งแต่ปี 2553</span><span class="en">papers listed on this page, from 2010 onward</span></p>
+<p class="wide"><b><span class="th">เหรียญทองเกียรติยศ<wbr><span style="white-space:nowrap">เจนีวา</span></span><span class="en">Geneva Gold Medal</span></b><span class="th">จากผลงานระบบย่อความอัตโนมัติ โปรแกรมสรุปย่อข่าวออนไลน์ ในงานประกวดสิ่งประดิษฐ์และนวัตกรรมนานาชาติ ครั้งที่ 43 International Exhibition of Inventions Geneva ณ นครเจนีวา สมาพันธรัฐสวิส</span><span class="en">with the congratulations of the jury, for an automatic summarization system for online news, at the 43rd International Exhibition of Inventions Geneva, Switzerland</span></p>
+<p><b><span class="th">2549</span><span class="en">2006</span></b><span class="th">ปีที่เริ่มเป็นอาจารย์วิทยาการคอมพิวเตอร์ที่ มทร.ล้านนา น่าน</span><span class="en">the year Nongnuch began teaching computer science at RMUTL Nan</span></p>
+</div></section>
+
+<section class="band tint" id="about"><div class="in two">
+<div>
+<h2><span class="th">จากห้องเรียนที่น่าน สู่นโยบาย AI ระดับประเทศ</span><span class="en">From a classroom in Nan to national AI policy</span></h2>
+<div class="th"><p>ผศ.ดร.นงนุช เกตุ้ย จบชั้นมัธยมจากโรงเรียนสตรีศรีน่าน ศึกษาสาขาวิชาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์ มหาวิทยาลัยเชียงใหม่ ทั้งปริญญาตรีและโท เริ่มอาชีพด้วยงานโปรแกรมเมอร์และนักวิเคราะห์ระบบ ก่อนกลับมาสอนที่ มทร.ล้านนา น่าน</p><p>งานวิจัยระดับปริญญาเอกที่ SIIT มหาวิทยาลัยธรรมศาสตร์ ว่าด้วยการย่อความเอกสารภาษาไทยหลายฉบับโดยอัตโนมัติ ได้รับรางวัลวิทยานิพนธ์ดีเด่น ส่วนระบบสรุปข่าวออนไลน์อัตโนมัติได้รับเหรียญทองจากเจนีวา</p><p>ปัจจุบันทำงานควบคู่กันทั้งการสอน การวิจัย การพัฒนากำลังคนด้าน AI และการให้คำปรึกษาแก่หน่วยงานรัฐในจังหวัดน่านและระดับประเทศ</p></div>
+<div class="en"><p>Nongnuch Ketui finished school at Satri Si Nan School and took both bachelor’s and master’s degrees in computer science at the Faculty of Science, Chiang Mai University. Nongnuch started out as a programmer analyst, then returned to Nan to teach at RMUTL.</p><p>Doctoral research at SIIT, Thammasat University, on automatic summarization of multiple Thai documents earned a distinguished thesis award. An automatic online news summarizer also won gold in Geneva.</p><p>Today the work spans teaching, research, training Thailand’s AI workforce, and advising public bodies in Nan and at national level.</p></div>
+<ul class="tags" id="tags"></ul>
+</div>
+<div><h3 style="margin-bottom:14px"><span class="th">บทบาทสำคัญ</span><span class="en">Key roles</span></h3><ul class="rows" id="roles"></ul></div>
+</div></section>
+
+<section class="band ind"><div class="in"><blockquote><span class="th">“ความรู้ใดที่เรามี ควรถ่ายทอดความรู้นั้นให้กับคนอื่นที่ยังไม่รู้ ให้มากที่สุดเท่าที่เราทำได้ … ควรสอนให้รู้จักการคิดวิเคราะห์ การเข้าใจความเป็นมนุษย์ เพื่อใช้ AI ให้เป็น มากกว่าการใช้ได้เท่านั้น”</span><span class="en">“Whatever knowledge we have, we should pass on to those who do not yet have it, as much as we possibly can … We should teach analytical thinking and an understanding of what it is to be human, so that people use AI well, rather than merely being able to use it.”</span></blockquote>
+<p class="sm"><span class="th">นงนุช เกตุ้ย · แนวคิดและหลักการทำงาน</span><span class="en">Nongnuch Ketui, on working principles (translated from Thai)</span></p></div></section>
+
+<section class="band" id="work"><div class="in"><h2><span class="th">ใช้ AI กับงานจริงของคนและชุมชน</span><span class="en">AI put to work for people and communities</span></h2><div class="work" id="works"></div></div></section>
+
+<svg class="weave" aria-hidden="true"><rect width="100%" height="100%" fill="url(#nam)"/></svg>
+<section class="band lacb" id="awards"><div class="in"><h2><span class="th">รางวัลและเกียรติยศ</span><span class="en">Awards and honours</span></h2>
+<div class="top"><img src="img/award-chamber.jpg" alt="พิธีมอบรางวัลนักวิชาชีพสตรีดีเด่น หอการค้าไทย / Outstanding Women Professionals Award ceremony" width="1200" height="799"><p><b><span class="th">นักวิชาชีพสตรีดีเด่น หอการค้าไทย ปี 2568</span><span class="en">Outstanding Women Professionals Award, Thai Chamber of Commerce, 2025</span></b><span class="th">ยกย่องผลงานด้านวิชาชีพและการสร้างประโยชน์แก่สังคม</span><span class="en">Recognised for professional work and contribution to society.</span></p></div>
+<ul class="rows" id="aw"></ul></div></section>
+
+<section class="band" id="projects"><div class="in"><h2><span class="th">โครงการวิจัยและพัฒนาที่ได้รับทุน</span><span class="en">Funded research and development projects</span></h2>
+<ul class="proj" id="proj"></ul>
+<details><summary><span class="th">ทุนวิจัยอื่น ๆ ปี 2553–2563</span><span class="en">Earlier grants, 2010–2020</span></summary><ul class="rows" id="old"></ul></details></div></section>
+
+<section class="band tint" id="publications"><div class="in"><h2><span class="th">ผลงานตีพิมพ์</span><span class="en">Publications</span></h2>
+<div class="ctl"><input id="q" type="search" aria-label="ค้นหาผลงาน / Search publications"><button data-k="" aria-pressed="true"><span class="th">ทั้งหมด</span><span class="en">All</span></button><button data-k="j" aria-pressed="false"><span class="th">วารสาร</span><span class="en">Journals</span></button><button data-k="i" aria-pressed="false"><span class="th">ประชุมนานาชาติ</span><span class="en">International conferences</span></button><button data-k="n" aria-pressed="false"><span class="th">ประชุมระดับชาติ</span><span class="en">National conferences</span></button></div>
+<p class="sm mute" id="cnt" aria-live="polite"></p><ul class="pubs" id="pubs"></ul>
+<h3 style="margin:48px 0 14px"><span class="th">ทรัพย์สินทางปัญญา</span><span class="en">Intellectual property</span></h3><ul class="rows" id="ip"></ul></div></section>
+
+<section class="band" id="gallery"><div class="in"><div class="gh"><h2><span class="th">ภาพกิจกรรม</span><span class="en">Gallery</span></h2><div><button id="prev" aria-label="ก่อนหน้า / Previous">←</button><button id="next" aria-label="ถัดไป / Next">→</button></div></div><div class="gal" id="gal" tabindex="0" role="region" aria-label="ภาพกิจกรรม / Gallery"></div></div></section>
+
+<section class="band tint" id="speaking"><div class="in"><h2><span class="th">วิทยากร ผู้ทรงคุณวุฒิ และงานบริการวิชาการ</span><span class="en">Speaking, expert review and academic service</span></h2><ul class="talk" id="talk"></ul></div></section>
+</main>
+<svg class="weave" aria-hidden="true"><rect width="100%" height="100%" fill="url(#nam)"/></svg>
+<footer class="band" id="contact"><div class="in two">
+<div><h2><span class="th">เชิญบรรยาย ร่วมวิจัย หรือปรึกษางานด้าน AI</span><span class="en">Invite a talk, start a collaboration, or ask about AI</span></h2><a class="mail" href="mailto:nongnuchketui@rmutl.ac.th">nongnuchketui@rmutl.ac.th</a><a class="mail" href="mailto:nongnuchketui@gmail.com">nongnuchketui@gmail.com</a><button class="btn" id="copy"><span class="th">คัดลอกอีเมลทั้งสอง</span><span class="en">Copy both emails</span></button> <span id="ok" role="status"></span></div>
+<div><address><h3><span class="th">มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา น่าน</span><span class="en">Rajamangala University of Technology Lanna Nan</span></h3><span class="th">หลักสูตรวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์และเทคโนโลยีการเกษตร<br>59 หมู่ 13 ต.ฝายแก้ว อ.ภูเพียง จ.น่าน 55000<br>โทร. 0 5471 0259</span><span class="en">Computer Science, Faculty of Science and Agricultural Technology<br>59 Moo 13, Fai Kaeo, Phu Phiang, Nan 55000, Thailand<br>Tel. +66 (0) 54 710 259</span></address>
+<address><h3><span class="th">สมาคมปัญญาประดิษฐ์ประเทศไทย (AIAT)</span><span class="en">Artificial Intelligence Association of Thailand (AIAT)</span></h3><span class="th">160 หมู่ 5 ถ.ติวานนท์ ต.บางกะดี อ.เมือง จ.ปทุมธานี 12000</span><span class="en">160 Moo 5, Tiwanont Road, Bangkadi, Muang, Pathum Thani 12000, Thailand</span></address></div>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),put=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
+const L=(t,e)=>`<span class="th">${t}</span><span class="en">${e}</span>`;
+const Y=(a,b)=>{const r=o=>b===undefined?a+o:b===0?`${a+o}–`:`${a+o}–${b+o}`;return L(r(543)+(b===0?'ปัจจุบัน':''),r(0)+(b===0?'present':''))};
+
+// Nan "flowing water" weave: stepped waves on a 10px grid
+{const st=[0,1,2,3,4,5,6,7,7,6,5,4,3,2,1,0],c=['#f6b73c','#5a0c24','#ffdbe4','#27235c','#d9476b'];let s='<rect width="160" height="150" fill="#8a1538"/>';
+for(let r=-4;r<6;r++)st.forEach((h,x)=>{s+=`<rect x="${x*10}" y="${r*30+h*10}" width="10.2" height="20" fill="${c[(r+5)%5]}"/>`});$('nam').innerHTML=s}
+
+put('tags',[['ปัญญาประดิษฐ์','Artificial intelligence'],['การเรียนรู้ของเครื่อง','Machine learning'],['การประมวลผลภาษาธรรมชาติ','Natural language processing'],['การย่อความอัตโนมัติ','Text summarization'],['วิทยาการข้อมูล','Data science'],['การสกัดสารสนเทศ','Information extraction'],['การวิเคราะห์และออกแบบระบบ','System analysis and design']],a=>`<li>${L(...a)}</li>`);
+
+put('roles',[
+[2025,2029,'อุปนายกคนที่ 1 สมาคมปัญญาประดิษฐ์ประเทศไทย (AIAT)','First Vice President, Artificial Intelligence Association of Thailand (AIAT)'],
+[2026,2029,'กรรมการผู้ทรงคุณวุฒิ สภาวิทยาลัยชุมชนน่าน','Expert member, Nan Community College Council'],
+[2026,undefined,'ที่ปรึกษาการจัดทำแผนงบประมาณจังหวัดน่าน ปีงบประมาณ 2571–2575','Advisor on Nan Province’s budget plan for fiscal years 2028–2032'],
+[2025,0,'คณะกรรมการจัดทำความเป็นไปได้ AI Transformation ของมหาวิทยาลัยน่าน','Committee member, AI transformation feasibility for Nan University'],
+[2024,2026,'ที่ปรึกษาคณะกรรมาธิการวิสามัญพิจารณาศึกษาแนวทางในการควบคุมและส่งเสริมการใช้เทคโนโลยีปัญญาประดิษฐ์เพื่อรองรับการเปลี่ยนแปลงในอนาคต สภาผู้แทนราษฎร','Advisor to the House of Representatives commission studying how to regulate and promote artificial intelligence'],
+[2022,2025,'ผู้ทรงคุณวุฒิ/อนุกรรมการบริหารราชการเชิงยุทธศาสตร์ คณะกรรมการศึกษาธิการจังหวัดน่าน','Expert and strategic administration subcommittee member, Nan Provincial Education Committee'],
+[2023,2024,'รองคณบดีฝ่ายวิชาการและกิจการนักศึกษา คณะวิทยาศาสตร์และเทคโนโลยีการเกษตร มทร.ล้านนา','Deputy Dean for Academic and Student Affairs, Faculty of Science and Agricultural Technology, RMUTL']
+],r=>`<li><time>${Y(r[0],r[1])}</time><span>${L(r[2],r[3])}</span></li>`);
+
+put('works',[
+['พัฒนากำลังคนด้าน AI ของประเทศ','Training Thailand’s AI workforce','ร่วมดำเนินโครงการ AI for All / Super AI Engineer กับ AIAT ตั้งแต่ปี 2563 และเป็นหัวหน้าโครงการในปีที่ 5–6 เพื่อสร้างนวัตกร วิศวกร และนักวิจัยด้าน AI','On the AI for All / Super AI Engineer committee with AIAT since 2020, and project leader for years 5–6, developing AI innovators, engineers and researchers.'],
+['การท่องเที่ยวและวัฒนธรรม','Tourism and heritage','หัวหน้าโครงการแพลตฟอร์ม AI ท่องเที่ยวประวัติศาสตร์สู่จักรวาลนฤมิตรในชุมพรและระนอง และโครงการท่องเที่ยวเชิงอาหารกับชุมชนป่าแลวหลวง อ.สันติสุข จ.น่าน','Led an AI platform bringing historical tourism in Chumphon and Ranong into the metaverse, and a gastronomy tourism project with the Pa Laeo Luang community in Santi Suk, Nan.'],
+['เศรษฐกิจชุมชนน่าน','Nan’s local economy','พัฒนาระบบแนะนำผลิตภัณฑ์ Nan OTOP ระบบการตลาดออนไลน์สำหรับกลุ่มผ้าทอบ้านปางกอม และเครื่องมือวางแผนการเพาะปลูกสำหรับเกษตรกร','Built the Nan OTOP recommendation system, online marketing support for the Ban Pang Kom weavers, and crop-planning tools for farmers.'],
+['สาธารณสุข','Public health','วิเคราะห์ความต้องการระบบสารสนเทศให้โรงพยาบาลน่าน ช่วยงานบันทึกข้อมูลวัคซีนโควิดผ่าน “หมอพร้อม” และร่วมวิจัย AI ประเมินพฤติกรรมการดูแลสุขภาพ','Analysed information-system needs for Nan Hospital, helped with COVID vaccination records in the Mor Prom app, and co-researched AI that assesses public health behaviour.'],
+['มาตรฐานวิชาชีพไอที','IT professional standards','กรรมการออกข้อสอบมาตรฐานวิชาชีพไอที (ITPE) ร่วมกับญี่ปุ่น ฟิลิปปินส์ เวียดนาม เมียนมา มองโกเลีย บังกลาเทศ และไทย ตั้งแต่ปี 2561','Question-setting committee for the IT Professional Examination (ITPE) with Japan, the Philippines, Vietnam, Myanmar, Mongolia, Bangladesh and Thailand, since 2018.'],
+['เวทีระหว่างประเทศ','International forums','ผู้แทนร่วมประชุม ASEAN Green Jobs Forum กับกระทรวงแรงงานที่มาเลเซีย และการประชุม UNITAR ที่ประเทศจีน ว่าด้วยการเปลี่ยนแปลงของเทคโนโลยี AI','Delegate to the ASEAN Green Jobs Forum in Malaysia with the Ministry of Labour, and to a UNITAR meeting in China on AI-driven change.']
+],w=>`<article><h3>${L(w[0],w[1])}</h3><p>${L(w[2],w[3])}</p></article>`);
+
+put('aw',[
+[2025,,'รางวัลจริยธรรมด้านการบริการสาธารณะ มทร.ล้านนา','RMUTL Public Service Ethics Award'],
+[2024,,'นักวิจัยดีเด่น ประเภทสร้างชื่อเสียงให้ มทร.ล้านนา น่าน','RMUTL Nan Outstanding Researcher in Reputation'],
+[2022,,'อาจารย์ดีเด่นด้านงานวิชาการ “ราชมงคลล้านนาสรรเสริญ” มทร.ล้านนา','RMUTL Outstanding Lecturer in Academic Work'],
+[2020,,'นักวิจัยดีเด่นด้านการวิจัยเทคโนโลยี มทร.ล้านนา น่าน','RMUTL Nan Outstanding Researcher in Technology Research'],
+[2020,,'เครื่องราชอิสริยาภรณ์ตริตาภรณ์มงกุฎไทย (ต.ม.)','Commander (Third Class), Order of the Crown of Thailand'],
+[2019,,'ผู้สนับสนุนงานสารสนเทศด้านสาธารณสุขดีเด่น วันมหิดล โรงพยาบาลน่าน','Outstanding Supporter of Public Health Informatics, Mahidol Day, Nan Hospital'],
+[2015,,'เหรียญทองเกียรติยศ งานสิ่งประดิษฐ์นานาชาติเจนีวา ครั้งที่ 43 สวิตเซอร์แลนด์ จากระบบย่อข่าวออนไลน์อัตโนมัติ','Gold Medal with the Congratulations of the Jury, 43rd International Exhibition of Inventions of Geneva, for automatic online news summarization'],
+[2014,,'วิทยานิพนธ์ดีเด่น ระดับบัณฑิตศึกษา สาขาวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยธรรมศาสตร์','Distinguished Thesis Award, graduate level, Science and Technology, Thammasat University'],
+[2014,,'เครื่องราชอิสริยาภรณ์จัตุรถาภรณ์ช้างเผือก (จ.ช.)','Companion (Fourth Class), Order of the White Elephant'],
+[2012,,'Second-Best Student Award การประชุม KICSS 2012 จากบทความ TED-Seg','Second-Best Student Award, KICSS 2012, for the TED-Seg paper'],
+[2011,2012,'ทุนโครงการมหาวิทยาลัยวิจัยแห่งชาติ สำนักงานคณะกรรมการการอุดมศึกษา','Scholarship, National Research University Project, Office of the Higher Education Commission'],
+[2009,2010,'ทุนการศึกษา SIIT','SIIT Scholarship']
+],r=>`<li><time>${Y(r[0],r[1])}</time><span>${L(r[2],r[3])}</span></li>`);
+
+const PMUB=['บพค.','PMU-B'],NRCT=['วช.','NRCT'],FF=['ทุน Fundamental Fund มทร.ล้านนา','RMUTL Fundamental Fund'];
+const J=[
+[1,2026,2027,'พัฒนากำลังคนทักษะสูงด้านปัญญาประดิษฐ์ เพื่อยกระดับศักยภาพบุคลากรในภาคอุตสาหกรรมและงานวิจัย','High-skilled AI workforce development for industry and research personnel',PMUB],
+[0,2026,2027,'พัฒนาระบบเตือนภัยน้ำท่วมอัจฉริยะและแผนรับมือภัยพิบัติแบบมีส่วนร่วม: กรณีศึกษาพื้นที่เสี่ยงอุทกภัย อ.หาดใหญ่ จ.สงขลา และ อ.เมือง จ.น่าน','Smart flood-warning system and participatory disaster response plan: flood-risk areas in Hat Yai, Songkhla and Mueang Nan, Nan',NRCT],
+[0,2026,2027,'การอนุรักษ์และยกระดับพืชพื้นถิ่นจังหวัดน่าน: กรณีศึกษาบัวนันทอุบล มะเขาควาย และมะเกี๋ยง เพื่อต่อยอดพันธุกรรมและสร้างมูลค่าเพิ่มอย่างยั่งยืน','Conserving and upgrading native plants of Nan: Bua Nantha Ubon, Ma Khao Khwai and Ma Kiang, for genetic development and sustainable added value',NRCT],
+[1,2025,2026,'พัฒนากำลังคนสมรรถนะสูงด้านปัญญาประดิษฐ์ นวัตกร วิศวกร และนักวิจัย (Super AI X)','High-calibre AI manpower: innovators, engineers and researchers (Super AI X Development)',PMUB],
+[0,2025,undefined,'แพลตฟอร์มวิเคราะห์ข้อมูลอาชญากรรมจากระบบ CRIMES ด้วยปัญญาประดิษฐ์','AI platform for analysing crime data from the CRIMES system',NRCT],
+[0,2024,2025,'พัฒนากำลังคนด้าน AI และ Prompt Engineer สำหรับอุตสาหกรรมสุขภาพ พลังงานและสิ่งแวดล้อม การเงิน และดิจิทัล','AI and prompt engineering manpower for the health, energy and environment, finance and digital industries',PMUB],
+[1,2024,2025,'พัฒนานักวิจัยด้านเทคโนโลยีปัญญาประดิษฐ์ของ มทร.ล้านนา (AI-RMUTL)','Artificial Intelligence for RMUTL Researchers (AI-RMUTL)',FF],
+[1,2024,2025,'ศึกษาศักยภาพเครือข่ายเชิงพื้นที่และจัดทำข้อเสนอโครงการ เพื่อถ่ายทอดเทคโนโลยีสู่ชุมชนฐานราก','Area-based network potential and proposals for technology transfer to grassroots communities',['เครือข่ายบริหารการวิจัยภาคเหนือตอนบน','Upper Northern Research Administration Network']],
+[0,2022,2023,'อบรมพัฒนาขีดความสามารถด้านปัญญาประดิษฐ์ขั้นสูงแก่นักวิจัย วิศวกร นวัตกร และนักเทคโนโลยี','Advanced AI competency training for researchers, engineers, innovators and technologists',NRCT],
+[1,2022,2023,'แพลตฟอร์มปัญญาประดิษฐ์เพื่อส่งเสริมการท่องเที่ยวประวัติศาสตร์สู่จักรวาลนฤมิตร (AI-MHT)','AI platform for metaverse historical tourism (AI-MHT)',NRCT],
+[0,2022,undefined,'ปัญญาประดิษฐ์เพื่อประเมินพฤติกรรมการดูแลสุขภาพของประชาชน ระยะที่ 2','AI for assessing public health behaviour, phase 2',NRCT],
+[1,2022,undefined,'นวัตกรรมการท่องเที่ยวสร้างสรรค์บนเส้นทางการค้าดินแดนสุวรรณภูมิ','Creative tourism innovation on the Suvarnabhumi trade route',['AIAT','AIAT']],
+[1,2021,2022,'แพลตฟอร์มดิจิทัลและ AI จัดการผลิตภัณฑ์ OTOP จังหวัดน่าน','Digital and AI management platform for Nan OTOP products',FF],
+[0,2019,2023,'ปัญญาประดิษฐ์สำหรับทุกคน AI/Robotics for All ปีที่ 1–3 (Super AI Engineer)','AI/Robotics for All, seasons 1–3 (Super AI Engineer)',PMUB]
+];
+$('led').textContent=J.filter(p=>p[0]).length;
+put('proj',J,p=>`<li><time class="yr">${Y(p[1],p[2])}</time><div><h3>${L(p[3],p[4])}</h3><span class="mute sm"><i class="${p[0]?'l':''}"></i>${p[0]?L('หัวหน้าโครงการ','Project leader'):L('ผู้ร่วมวิจัย','Co-researcher')} · ${L(...p[5])}</span></div></li>`);
+
+put('old',[
+[2019,2020,'อัลกอริทึมวิเคราะห์ข้อมูลขนาดใหญ่และระบบสืบค้นเพื่อประเมินข้อเสนอโครงการวิจัย (กฟผ.) · ผู้ช่วยนักวิจัย','Big-data algorithms and search for evaluating research proposals (EGAT) · research assistant'],
+[2018,,'ระบบสนับสนุนการตลาดออนไลน์ กลุ่มทอผ้าย้อมสีธรรมชาติบ้านปางกอม · หัวหน้าโครงการ','Online marketing support for the Ban Pang Kom natural-dye weavers · leader'],
+[2018,,'โปรแกรมวางแผนการผลิตกระเจี๊ยบเขียวให้สอดคล้องกับตลาดล่วงหน้า · หัวหน้าโครงการ','Okra production planning software for forward markets · leader'],
+[2018,,'ระบบสืบค้นย้อนกลับของกระเจี๊ยบเขียว · ผู้ร่วมวิจัย','Okra traceability system · co-researcher'],
+[2018,,'โปรแกรมตรวจจับขนาดมาตรฐานของกระเจี๊ยบเขียวด้วยการประมวลผลภาพ · ผู้ร่วมวิจัย','Okra size grading by image processing · co-researcher'],
+[2016,,'ระบบคลังข้อมูลการเกษตรเพื่อวิเคราะห์ต้นทุนและรายได้ล่วงหน้า · หัวหน้าโครงการ','Agricultural data warehouse for forecasting cost and income · leader'],
+[2015,,'ระบบคลังข้อสอบออนไลน์ · หัวหน้าโครงการ','Online exam bank · leader'],
+[2015,,'ระบบตรวจสอบย้อนกลับกระบวนการผลิตกาแฟด้วยบาร์โค้ดสองมิติ · หัวหน้าโครงการ','Coffee production traceability with 2D barcodes · leader'],
+[2015,,'ระบบจัดการข้อมูลทะเบียนประวัติเพื่อประเมินผลงานบุคลากร · หัวหน้าโครงการ','Personnel records system for performance evaluation · leader'],
+[2010,2012,'การสรุปความจากเอกสารภาษาไทยหลายเอกสารด้วยเทคนิคเชิงกราฟ (NECTEC) · ผู้ช่วยนักวิจัย','Multi-document summarization using graph-based techniques (NECTEC) · assistant investigator']
+],r=>`<li><time>${Y(r[0],r[1])}</time><span>${L(r[2],r[3])}</span></li>`);
+
+const D='https://doi.org/',P=[
+[2026,'i','ThaiVoice-GUIBench: A Controlled Diagnostic Benchmark for Thai and Code-Switched Spoken GUI Grounding','P. Amnuaikitwanit, T. Supnithi, N. Ketui','iSAI-NLP 2026, IEEE, 19–21 Nov 2026, DOI 10.1109/iSAI-NLP71652.2026','https://ieeexplore.ieee.org/document/11833407'],
+[2026,'i','Distance-Based AI-Mediated Formative Assessment for Modeling Cognitive State Transitions in Highly Abstract Domains','A. Sanguansri, Y. Pothongsunun, T. Charonathammo Na Nan, C. Kerdchor, N. Ketui, N. Jaimud','iSAI-NLP 2026, IEEE, 19–21 Nov 2026, DOI 10.1109/iSAI-NLP71652.2026','https://ieeexplore.ieee.org/document/11833385'],
+[2026,'i','Resource-Aware SDG Research Classification: A Comparative Evaluation of Rule-Based, SdgBERT, and Large Language Models','P. Raknim, S. Thawornlimpaphong, N. Ketui','iSAI-NLP 2026, IEEE, 19–21 Nov 2026, DOI 10.1109/iSAI-NLP71652.2026','https://ieeexplore.ieee.org/document/11833441'],
+[2026,'i','Same Recipe, Different Answer: Auditing LLM Contamination-Overlap Measurement in Thai','P. Jewjinda, T. Techathummaserd, R. Buakaew, P. Kerdpramote, S. Wattanapornmongkol, T. Supnithi, N. Ketui, C. Kulworatit','iSAI-NLP 2026, IEEE, 19–21 Nov 2026, DOI 10.1109/iSAI-NLP71652.2026','https://ieeexplore.ieee.org/document/11833397'],
+[2026,'i','Did the Fix Reach Thai? Pre-Tokenizer Repairs and the Thai Token Tax Across LLM','P. Kerdpramote, S. Wattanapornmongkol, T. Supnithi, N. Ketui, T. Thuamsod, C. Kulworatit','iSAI-NLP 2026, IEEE, 19–21 Nov 2026, DOI 10.1109/iSAI-NLP71652.2026','https://ieeexplore.ieee.org/document/11833422'],
+[2026,'i','When Does Audio Grounding Help? A Fixed-Update Study of Speech Data Selection','S. Wattanapornmongkol, P. Kerdpramote, T. Supnithi, N. Ketui','iSAI-NLP 2026, IEEE, 19–21 Nov 2026, DOI 10.1109/iSAI-NLP71652.2026','https://ieeexplore.ieee.org/document/11833393'],
+[2025,'j','การวิเคราะห์ปัจจัยเชิงสาเหตุและกลยุทธ์เพื่อเสริมสร้างความได้เปรียบทางการแข่งขันของวิสาหกิจชุมชนกลุ่มทอผ้าบ้านซาวหลวง จังหวัดน่าน','ดวงแก้ว ก., พงสะพัง ก., ตั้งจิตนุสรณ์ ก., เกตุ้ย น., แก้วศิริรุ่ง ศ., หอมจันทร์ ข., ฝั้นคำอ้าย ว., อูปแก้ว บ., ไชยแสน ณ.','วารสารวิชาการมหาวิทยาลัยการจัดการและเทคโนโลยีอีสเทิร์น 22(2), 112–128','https://so06.tci-thaijo.org/index.php/umt-poly/article/view/288975'],
+[2025,'p','SiamGPT: Quality-First Fine-Tuning for Stable Thai Text Generation','T. Pairatsuppawat, A. Tachaapornchai, P. Kusolsomboon, C. Chaiwong, T. Chay-intr, K. Viriyayudhakorn, N. Ketui, A. B. Wong','arXiv preprint arXiv:2512.19455','https://arxiv.org/abs/2512.19455'],
+[2025,'i','Structured Hackathons: A Pedagogical Model For AI Education','J. Puthipiroj, T. Supnithi, N. Ketui, N. Thongthungwong','International Conference on Artificial Intelligence in Education, Springer, pp. 261–273'],
+[2025,'i','Enhancing Social and Economic Well-being through Smart Farming: A Case Study in Pa-Laew Pak Dee Dee, Nan, Thailand','P. Suntornmeth, W. Fankam-ai, K. Homjun, N. Ketui, A. Sanguansri, S. Kaewsirirung','ECTI DAMT & NCON 2025, IEEE, pp. 152–157'],
+[2024,'i','MAHASAMUT: AI-Powered Thai Tourism using Multimodal Agents','N. Ketui, P. Pengpun, K. Boonmeeprakob, P. Khlaisamniang, T. Supnithi','9th Linguistic and Cognitive Approaches to Dialog Agents Workshop, Kyoto; CEUR Workshop Proceedings 3862, pp. 56–65'],
+[2024,'i','The Impact of Prompt Engineering on Large Language Models: A Case Study of Sustainable Development Goals','P. Chuayrod, S. Soysangwarn, P. Siripathavanich, P. Raknim, N. Ketui','iSAI-NLP 2024, IEEE, pp. 1–6'],
+[2024,'j','Market Basket Analysis using Association Rule Mining and Its Application','S. Kaewsirirung, K. Homjun, W. Fankam-ai, K. Polyiam, J. Muangsan, W. Wisomka, N. Ketui','Journal of Science and Technology Mahasarakham University 43(6)'],
+[2023,'j','การพัฒนาโปรแกรมจำแนกประเภทหน้ากากและตรวจจับการสวมใส่ด้วยเทคโนโลยีประมวลผลภาพ (Development of Mask Classification and Wearing Detection Program with Image Processing Technology)','วรวิทย์ ฝั้นคำอ้าย, ศุภชัย วงศ์นภาวิเศษ, สหวรรษ กิติยะ, นงนุช เกตุ้ย','Journal of Engineering and Digital Technology 11(1), 43–53'],
+[2023,'i','A Web Platform for Measuring Frog Size and Counting via Contour Detection and Image Segmentation','W. Fankam-ai, P. Rintha, T. Inthajak, S. Kaewsirirung, N. Ketui, K. Homjun','JCSSE 2023, IEEE, pp. 374–379'],
+[2022,'i','The Effect of Beta-Carotene contain in The Pumpkin using IoT Technology in Polyhouse','K. Homjun, K. Namkane, S. Kaewsirirung, N. Ketui, W. Fankam-ai','iSAI-NLP 2022, IEEE, pp. 1–6',D+'10.1109/iSAI-NLP56921.2022.9960283'],
+[2021,'j','การพัฒนาระบบตรวจสอบข้อสอบอัตนัยภาษาไทยบนพื้นฐานการวัดค่าความคล้ายคลึง','รักชาติภูมิ วงศ์สาระ, ขนิษฐา หอมจันทร์, นงนุช เกตุ้ย','วารสารวิชาการการประยุกต์ใช้เทคโนโลยีสารสนเทศ 7(2), 8–16'],
+[2020,'i','Discovering of Personal Name Prefix Patterns in Thai Researcher Corpus and Its Application','N. Ketui, N. Tongtep, T. Theeramunkong','ECTI-CON 2020, IEEE, pp. 275–278',D+'10.1109/ECTI-CON49241.2020.9158214'],
+[2019,'j','Association Rule Mining with Permutation for Estimating Students Performance and Its Smart Education System','N. Ketui, W. Wisomka, K. Homjun','Journal of Computers 30(2), 93–102'],
+[2019,'i','Using Classification Data Mining Techniques for Students Performance Prediction','N. Ketui, W. Wisomka, K. Homjun','ECTI DAMT-NCON 2019, IEEE, pp. 359–363',D+'10.1109/ECTI-NCON.2019.8692227'],
+[2019,'i','Using Similarity Measurement based on Image Feature for Gesell Figure Drawing Test Application','K. Homjun, W. Fankam-ai, S. Kaewsirirung, N. Ketui, P. Issaradunrongkul','ECTI DAMT-NCON 2019, IEEE, pp. 354–358',D+'10.1109/ECTI-NCON.2019.8692302'],
+[2019,'j','การพัฒนาโปรแกรมคอมพิวเตอร์สำหรับวางแผนการเพาะปลูกกระเจี๊ยบเขียว กรณีศึกษากลุ่มวิสาหกิจชุมชนกระเจี๊ยบเขียว จ.พะเยา','กรรชัย วงค์ไชยา, ขนิษฐา หอมจันทร์, นงนุช เกตุ้ย','วารสารวิจัยเทคโนโลยีนวัตกรรม มทร.ล้านนา 3(1), 16–26'],
+[2019,'j','การพัฒนาระบบสนับสนุนการตลาดออนไลน์โดยใช้เนื้อหาดิจิทัล กรณีศึกษากลุ่มผ้าทอย้อมสีธรรมชาติบ้านปางกอม อ.สองแคว จ.น่าน','นงนุช เกตุ้ย, ขนิษฐา หอมจันทร์, วรวิทย์ ฝั้นคำอ้าย, เดชาวัต ฤชุโรจน์, อมิต โกชุ','วารสารสักทอง: วารสารวิทยาศาสตร์และเทคโนโลยี 6(2), 33–42'],
+[2018,'n','การพัฒนาโปรแกรมคอมพิวเตอร์สำหรับวางแผนการเพาะปลูกกระเจี๊ยบเขียว กรณีศึกษากลุ่มวิสาหกิจชุมชนกระเจี๊ยบเขียว จังหวัดพะเยา','นงนุช เกตุ้ย, กรรชัย วงศ์ไชยยา, ชัชชัย ดีสุหล้า','การประชุมวิชาการการวิจัยและนวัตกรรมสร้างสรรค์ ครั้งที่ 5, มทร.ล้านนา ตาก'],
+[2018,'n','การพัฒนาโปรแกรมคอมพิวเตอร์เพื่อตรวจจับขนาดมาตรฐานของกระเจี๊ยบเขียวด้วยเทคนิคประมวลผลภาพ','วรวิทย์ ฝั้นคำอ้าย, นงนุช เกตุ้ย, กิตติ อุดอ้าย','การประชุมวิชาการการวิจัยและนวัตกรรมสร้างสรรค์ ครั้งที่ 5, มทร.ล้านนา ตาก'],
+[2018,'n','การพัฒนาระบบสืบค้นย้อนกลับของกระเจี๊ยบเขียว','ขนิษฐา หอมจันทร์, นงนุช เกตุ้ย, ศิริลักษณ์ แก้วศิริรุ่ง, ชนาพร อ้วนทนะ','การประชุมวิชาการการวิจัยและนวัตกรรมสร้างสรรค์ ครั้งที่ 5, มทร.ล้านนา ตาก'],
+[2017,'i','A Mobile Application for Supporting Agriculture Investment with ROI-based Measurement','N. Ketui, K. Homjun, S. Deshar, A. Poolying','KICSS 2017, IEEE, pp. 189–190',D+'10.1109/KICSS2017.44'],
+[2017,'j','การพัฒนาระบบจัดการข้อมูลทะเบียนประวัติบุคลากรของ มทร.ล้านนา น่าน เพื่อสนับสนุนการประเมินผลปฏิบัติงาน','นงนุช เกตุ้ย, วิโรจน์ มงคลเทพ, บุศรินทร์ แซ่ลิ้ม, ภานุวัฒน์ ผาบสละ, นราพร จันพิบูลย์','วารสารสักทอง: วารสารวิทยาศาสตร์และเทคโนโลยี 4(1), 15–23'],
+[2017,'n','การทำนายแนวโน้มผลการเรียนของนักศึกษาคณะวิทยาศาสตร์และเทคโนโลยีการเกษตร มทร.ล้านนา น่าน โดยใช้เทคนิคการค้นหากฎความสัมพันธ์','วราวุธ วิสมกา, นงนุช เกตุ้ย, วิโรจน์ มงคลเทพ','การประชุมวิชาการการวิจัยและนวัตกรรมสร้างสรรค์, เชียงใหม่'],
+[2016,'j','Thai Multi-Document Summarization: Unit Segmentation, Unit-Graph Formulation, and Unit Selection','N. Ketui, T. Theeramunkong','Computing and Informatics 35(1), 1–29'],
+[2016,'i','Item-based Approach for Online Exam Performance and Its Application','N. Ketui, K. Homjun, K. Poonyasiri, J. Deepinjai, P. Luekhong','ECTI-CON 2016, IEEE, pp. 1–5'],
+[2016,'i','K-Mean Algorithm for Finding Students’ Proficiency with a Framework’s Item Examination','N. Ketui, K. Homjun, K. Poonyasiri, J. Deepinjai, P. Luekhong','PRICAI 2016 Workshop Proceedings, Phuket, pp. 101–107'],
+[2016,'n','ระบบจัดการข้อมูลทะเบียนประวัติ เพื่อประเมินผลงานของบุคลากรสายวิชาการของ มทร.ล้านนา น่าน','นงนุช เกตุ้ย, บุศรินทร์ แซ่ลิ้ม, ภานุวัฒน์ ผาบสละ, วิโรจน์ มงคลเทพ, นราพร จันพิบูลย์','การประชุมวิชาการการวิจัยและนวัตกรรมสร้างสรรค์ ครั้งที่ 3, เชียงใหม่'],
+[2016,'n','การพัฒนาระบบสืบค้นย้อนกลับกระบวนการผลิตกาแฟ โดยใช้เทคโนโลยีบาร์โค้ดสองมิติ','อนุพงศ์ ฐานิศติกุล, นงนุช เกตุ้ย, ขนิษฐา หอมจันทร์, ชัชชัย ดีสุหล้า','การประชุมวิชาการระดับชาติ วิทยาศาสตร์วิจัย ครั้งที่ 8'],
+[2016,'n','ระบบสารสนเทศเพื่อการจัดการตลาดสด: กรณีศึกษา ตลาดราชพัสดุ น่าน','ขนิษฐา หอมจันทร์, นงนุช เกตุ้ย, ณัฐสุนทร สังคาน, ปัทมาภรณ์ มินทะขัติ','การประชุมวิชาการระดับชาติ พะเยาวิจัย ครั้งที่ 5'],
+[2015,'j','An EDU-Based Approach for Thai Multi-Document Summarization and Its Application','N. Ketui, T. Theeramunkong, C. Onsuwan','ACM Transactions on Asian and Low-Resource Language Information Processing 14(1), 1–26'],
+[2013,'j','Thai Elementary Discourse Unit Analysis and Syntactic-based Segmentation','N. Ketui, T. Theeramunkong, C. Onsuwan','Information 16(10), 7423–7436'],
+[2013,'i','Thai News Text Summarization and Its Application','N. Ketui, T. Theeramunkong, C. Onsuwan','SNLP 2013, Phuket, pp. 215–220'],
+[2012,'i','A Rule-Based Method for Thai Elementary Discourse Unit Segmentation (TED-Seg)','N. Ketui, T. Theeramunkong, C. Onsuwan','KICSS 2012, Melbourne, IEEE, pp. 195–202'],
+[2011,'i','Analysis of Thai Elementary Discourse Units and Their Detection','P. Atsawintarangkun, N. Ketui, T. Theeramunkong, C. Haruechaiyasak','KICSS 2011, Beijing, pp. 122–129'],
+[2010,'i','Inclusion-based and Exclusion-based Approaches in Graph-based Multiple News Summarization','N. Ketui, T. Theeramunkong','KICSS 2010, Chiang Mai; Springer LNAI 6746, pp. 91–102']];
+$('n').textContent=P.length;
+const K={p:['บทความก่อนตีพิมพ์','Preprint'],j:['วารสาร','Journal'],i:['ประชุมนานาชาติ','International conference'],n:['ประชุมระดับชาติ','National conference']};
+let k='';const pubs=()=>{const q=$('q').value.trim().toLowerCase(),r=P.filter(p=>(!k||p[1]===k)&&(p.join(' ')+' '+(p[0]+543)).toLowerCase().includes(q));
+put('pubs',r,p=>`<li><span class="yr">${Y(p[0])}</span><div><p>${p[5]?`<a href="${p[5]}">${p[2]}</a>`:p[2]}</p><small>${p[3]}</small><small>${p[4]} · ${L(...K[p[1]])}</small></div></li>`);
+$('cnt').innerHTML=r.length?L(`แสดง ${r.length} จาก ${P.length} รายการ`,`Showing ${r.length} of ${P.length}`):L('ไม่พบผลงานที่ตรงกับคำค้น ลองใช้คำอื่นหรือเลือก “ทั้งหมด”','No matching papers. Try another word or choose “All”.')};
+$('q').addEventListener('input',pubs);
+const kb=document.querySelectorAll('[data-k]');kb.forEach(b=>b.addEventListener('click',()=>{k=b.dataset.k;kb.forEach(x=>x.setAttribute('aria-pressed',x===b));pubs()}));pubs();
+
+put('ip',[
+[2026,,'ลิขสิทธิ์โปรแกรมคอมพิวเตอร์ ระบบซอฟต์แวร์เสมือนจริงเพื่อส่งเสริมการยืดเหยียดกล้ามเนื้อในกลุ่มพนักงานสำนักงาน (Virtual Stretching Software for Office Workers) ทะเบียนข้อมูลเลขที่ ว1.000621 คำขอแจ้งข้อมูลเลขที่ 471317 ออกให้ ณ วันที่ 20 พฤษภาคม 2569','Software copyright, Virtual Stretching Software for Office Workers, registration no. ว1.000621, application no. 471317, issued 20 May 2026'],
+[2026,,'ลิขสิทธิ์โปรแกรมคอมพิวเตอร์ ระบบปัญญาประดิษฐ์ประเมินคุณภาพและระยะเก็บเกี่ยวฟ้าทะลายโจรผ่านไลน์แพลตฟอร์ม (AI-Based Assessment System for Andrographis Paniculata Harvest Quality via LINE Platform) ทะเบียนข้อมูลเลขที่ ว1.000610 คำขอแจ้งข้อมูลเลขที่ 471318 ออกให้ ณ วันที่ 18 พฤษภาคม 2569','Software copyright, AI-Based Assessment System for Andrographis Paniculata Harvest Quality via LINE Platform, registration no. ว1.000610, application no. 471318, issued 18 May 2026'],
+[2025,,'สิทธิบัตรการออกแบบผลิตภัณฑ์ “ลวดลายพรรณนาแห่งรุ่งอรุณ” คำขอเลขที่ 2502004003 ยื่นเมื่อ 5 สิงหาคม 2568 (อยู่ระหว่างพิจารณา)','Product design patent for a decorative pattern, “ลวดลายพรรณนาแห่งรุ่งอรุณ”, application no. 2502004003, filed 5 August 2025 (pending)'],
+[2025,,'ลิขสิทธิ์โปรแกรมคอมพิวเตอร์ ALERT AWARENESS FIGHT NCDs 19 กุมภาพันธ์ 2568','Software copyright, ALERT AWARENESS FIGHT NCDs, 19 February 2025'],
+[2013,,'สิทธิบัตร “The Semantic-based Approach on Automatic Thai Multi-Document Summarization” เลขที่ 36688 21 สิงหาคม 2556 (โอนสิทธิ์ให้มหาวิทยาลัยธรรมศาสตร์)','Patent, “The Semantic-based Approach on Automatic Thai Multi-Document Summarization”, no. 36688, 21 August 2013 (rights transferred to Thammasat University)']
+],r=>`<li><time>${Y(r[0],r[1])}</time><span>${L(r[2],r[3])}</span></li>`);
+
+put('gal',[
+['asean-green-jobs','ASEAN Green Jobs Forum 2025 ปุตราจายา มาเลเซีย 27–28 สิงหาคม 2568','ASEAN Green Jobs Forum 2025, Putrajaya, Malaysia, 27–28 August 2025'],
+['super-ai-tracks','บรรยายแนวทางพัฒนากำลังคน AI 3 สาย ในโครงการ Super AI Engineer Season 5','Presenting the three AI workforce tracks of Super AI Engineer Season 5'],
+['award-asocio','สมาคมปัญญาประดิษฐ์ประเทศไทยรับรางวัล ASOCIO AI in Workforce & Future Skills Award','The AI Association of Thailand receives the ASOCIO AI in Workforce & Future Skills Award'],
+['nan-panel','เสวนาสถานการณ์เทคโนโลยีดิจิทัลและ AI กับทิศทางแผนพัฒนาใน 5–10 ปี','Panel on digital technology, AI and development planning for the next 5–10 years'],
+['flood-warning','โครงการวิจัยระบบเตือนภัยน้ำท่วมอัจฉริยะ กรณีศึกษา อ.หาดใหญ่ จ.สงขลา และ อ.เมือง จ.น่าน','Smart flood-warning research project, with case studies in Hat Yai, Songkhla and Mueang Nan'],
+['women-ai','อบรม “ผู้หญิงยุคใหม่ รู้ทัน AI และกฎหมายดิจิทัล”','“Modern women: understanding AI and digital law” training'],
+['super-ai-next','กิจกรรมโครงการ Super AI Engineer กับ AIAT','At a Super AI Engineer event with AIAT'],
+['microsoft','คณะ AIAT เยี่ยมชมไมโครซอฟท์','The AIAT team visiting Microsoft'],
+['education-office','ประชุมที่สำนักงานศึกษาธิการจังหวัดน่าน','Meeting at the Nan Provincial Education Office'],
+['senate-course','หลักสูตรการประยุกต์ใช้ AI สำนักงานเลขาธิการวุฒิสภา 6 กรกฎาคม 2569','Applied AI course for the Secretariat of the Senate, 6 July 2026',1],
+['asean-foundation','เยือนมูลนิธิอาเซียน','Visiting the ASEAN Foundation']
+],g=>`<figure><img ${g[3]?'class="whole"':''} src="img/${g[0]}.jpg" alt="${g[1]} / ${g[2]}"><figcaption>${L(g[1],g[2])}</figcaption></figure>`);
+const go=d=>{const g=$('gal');g.scrollBy({left:d*(g.firstElementChild.offsetWidth+20),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+$('prev').addEventListener('click',()=>go(-1));$('next').addEventListener('click',()=>go(1));
+$('gal').addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();go(d)}});
+
+put('talk',[
+['บรรยายการพัฒนานวัตกรรมและความรู้ด้าน AI แก่เจ้าหน้าที่และบุคลากรรัฐสภา','AI innovation and AI literacy talks for parliamentary officers and staff'],
+['ให้คำปรึกษาการพัฒนาทักษะ AI (Data Science, Data Engineer, AI Engineer) แก่สำนักงานปลัดกระทรวง อว.','Advice on AI skills (data science, data engineering, AI engineering) for the Office of the Permanent Secretary, MHESI'],
+['เลขานุการจัดประชุม iSAI-NLP 2022 เชียงใหม่ และกรรมการจัดประชุมปี 2024 ชลบุรี 2025 ภูเก็ต และ 2026 กรุงเทพฯ','Secretary of iSAI-NLP 2022 in Chiang Mai; organising committee for 2024 in Chonburi, 2025 in Phuket and 2026 in Bangkok'],
+['ผู้ทรงคุณวุฒิตรวจบทความ วารสารสักทอง มหาวิทยาลัยราชภัฏกำแพงเพชร และงานประชุมวิชาการทั้งไทยและต่างประเทศ','Reviewer for Sakthong Journal, Kamphaeng Phet Rajabhat University, and for Thai and international conferences'],
+['กรรมการหลักสูตรวิทยาการคำนวณของ AIAT ซึ่งผ่านการรับรองจากคุรุสภา','Committee for AIAT’s computing science curriculum, certified by the Teachers’ Council of Thailand'],
+['กรรมการพิจารณาการแข่งขันโปรแกรมคอมพิวเตอร์แห่งประเทศไทย ร่วมกับ NECTEC','Judge for the National Computer Contest with NECTEC'],
+['อบรมวิทยาการคำนวณและ IoT แก่ครูและนักเรียน ณ มทร.ล้านนา น่าน และโรงเรียนท่าวังผาพิทยาคม','Computing science and IoT training for teachers and students at RMUTL Nan and Tha Wang Pha Pittayakom School'],
+['บรรยายเทคโนโลยีสารสนเทศในองค์กรแก่กรมพัฒนาชุมชนและงานประกันสังคม จังหวัดน่าน','Workplace IT talks for the Community Development Department and social security staff in Nan'],
+['บรรยายพาณิชย์อิเล็กทรอนิกส์แก่ผู้ประกอบการ Startup จังหวัดน่าน','E-commerce talks for start-up entrepreneurs in Nan'],
+['บรรยายการใช้เทคโนโลยีและสื่อสังคมออนไลน์ในชีวิตประจำวันแก่ผู้สูงอายุ','Everyday technology and social media classes for older people'],
+['บรรยายเทคโนโลยีสารสนเทศเพื่อการเกษตรแก่นักเรียนและเกษตรกร กศน. อ.ภูเพียง','IT for agriculture, for students and farmers at the Phu Phiang non-formal education centre'],
+['ร่วมถ่ายทำรายการ “ไปตามฝัน” ส่งเสริมวิสาหกิจชุมชนกาแฟนายูง อุดรธานี <a href="https://www.youtube.com/watch?v=wob-GZNs_Xw&t=177s">ชมบน YouTube</a>','Appeared on the programme “ไปตามฝัน” to promote the Na Yung coffee community enterprise, Udon Thani. <a href="https://www.youtube.com/watch?v=wob-GZNs_Xw&t=177s">Watch on YouTube</a>']
+],t=>`<li>${L(...t)}</li>`);
+
+const set=l=>{const h=document.documentElement;h.lang=h.dataset.lang=l;for(const x of['th','en'])$('b-'+x).setAttribute('aria-pressed',x===l);$('q').placeholder=l==='th'?'ค้นหาชื่อเรื่อง ผู้แต่ง หรือปี':'Search title, author or year';$('ok').textContent='';try{localStorage.setItem('lang',l)}catch{}};
+const fromHash=()=>{const l=location.hash.slice(1);return l==='en'||l==='th'?l:''};
+let saved='';try{saved=localStorage.getItem('lang')}catch{}
+set(fromHash()||(saved==='en'?'en':'th'));
+addEventListener('hashchange',()=>fromHash()&&set(fromHash()));
+$('b-th').addEventListener('click',()=>set('th'));$('b-en').addEventListener('click',()=>set('en'));
+$('copy').addEventListener('click',async()=>{const e=document.documentElement.dataset.lang==='en';try{await navigator.clipboard.writeText('nongnuchketui@rmutl.ac.th, nongnuchketui@gmail.com');$('ok').textContent=e?'Copied':'คัดลอกแล้ว'}catch{$('ok').textContent=e?'Please select and copy an address above':'กรุณาเลือกและคัดลอกอีเมลด้านบน'}});
+}
+</script>
+</body></html>
